@@ -1,0 +1,6 @@
+{
+  "name": "Ink & Fate",
+  "description": "A calligraphy-styled multiplayer text game for constructing anime factions, debate power-scaling, and voting on tiered leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

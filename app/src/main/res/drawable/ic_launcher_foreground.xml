@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized Hand-Brushed Cinnabar Ink Circle -->
+    <path
+        android:strokeColor="#B22222"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 54,24 A 30,30 0 1 1 53.9,24" />
+
+    <!-- Pure Calligraphic Gold Ink Core Detail -->
+    <path
+        android:strokeColor="#CD9B1D"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54,28 A 26,26 0 1 1 53.9,28" />
+
+    <!-- Elegant Stylized Crossed Swords (Ink Wash Design Silhouette) -->
+    <!-- Blade 1 -->
+    <path
+        android:fillColor="#FAFAF6"
+        android:pathData="M34,74 L74,34 L71,31 L31,71 Z" />
+    <!-- Blade 2 -->
+    <path
+        android:fillColor="#FAFAF6"
+        android:pathData="M74,74 L34,34 L31,37 L71,77 Z" />
+
+    <!-- Traditional Calligraphy Red Seal Stamp Spot inside center -->
+    <path
+        android:fillColor="#B22222"
+        android:pathData="M50,48 L58,48 L58,56 L50,56 Z" />
+    
+</vector>
